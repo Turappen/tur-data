@@ -20,6 +20,35 @@ jobs:
     steps:
       - uses: actions/checkout@v6
 
+      - name: Logg inn i Back4App som eksportbruker
+        shell: bash
+        env:
+          B4A_EXPORT_USER: ${{ secrets.B4A_EXPORT_USER }}
+          B4A_EXPORT_PASSWORD: ${{ secrets.B4A_EXPORT_PASSWORD }}
+        run: |
+          set -euo pipefail
+          if [ -z "$B4A_EXPORT_USER" ] || [ -z "$B4A_EXPORT_PASSWORD" ]; then
+            echo "Mangler secrets B4A_EXPORT_USER og/eller B4A_EXPORT_PASSWORD."
+            exit 1
+          fi
+          # Passordet sendes via stdin, så det aldri står på kommandolinjen
+          TOKEN=$(jq -cn --arg u "$B4A_EXPORT_USER" --arg p "$B4A_EXPORT_PASSWORD" '{username: $u, password: $p}' \
+            | curl -s -X POST "https://parseapi.back4app.com/login" \
+                -H "X-Parse-Application-Id: ${{ secrets.B4A_APP_ID }}" \
+                -H "X-Parse-REST-API-Key: ${{ secrets.B4A_REST_KEY }}" \
+                -H "X-Parse-Revocable-Session: 1" \
+                -H "Content-Type: application/json" \
+                --data-binary @- \
+            | jq -r '.sessionToken // empty')
+          if [ -z "$TOKEN" ]; then
+            echo "Innlogging feilet. Sjekk brukernavn og passord i B4A_EXPORT_USER og B4A_EXPORT_PASSWORD."
+            exit 1
+          fi
+          echo "::add-mask::$TOKEN"
+          echo "B4A_SESSION=$TOKEN" >> "$GITHUB_ENV"
+          echo "Logget inn som eksportbruker"
+
+
       - name: Tell besøk per dag
         shell: bash
         run: |
@@ -49,6 +78,7 @@ jobs:
             N=$(curl -sf -G "https://parseapi.back4app.com/classes/Visits$Y" \
               -H "X-Parse-Application-Id: ${{ secrets.B4A_APP_ID }}" \
               -H "X-Parse-REST-API-Key: ${{ secrets.B4A_REST_KEY }}" \
+              -H "X-Parse-Session-Token: $B4A_SESSION" \
               --data-urlencode "where=$WHERE" \
               --data-urlencode 'count=1' \
               --data-urlencode 'limit=0' \
@@ -99,3 +129,16 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: gh workflow run export.yml --ref main
+
+      - name: Logg ut av Back4App
+        if: always()
+        shell: bash
+        run: |
+          # Sletter sesjonsnøkkelen, så den ikke kan brukes etter kjøringen
+          if [ -n "${B4A_SESSION:-}" ]; then
+            curl -s -o /dev/null -X POST "https://parseapi.back4app.com/logout" \
+              -H "X-Parse-Application-Id: ${{ secrets.B4A_APP_ID }}" \
+              -H "X-Parse-REST-API-Key: ${{ secrets.B4A_REST_KEY }}" \
+              -H "X-Parse-Session-Token: $B4A_SESSION" || true
+            echo "Logget ut"
+          fi
