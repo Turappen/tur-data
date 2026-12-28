@@ -1,8 +1,8 @@
 {
   "year": "2026",
-  "generatedAt": "2026-12-04T17:19:34Z",
-  "totalVisits": 274970,
-  "totalControls": 21656,
+  "generatedAt": "2026-12-28T10:09:36Z",
+  "totalVisits": 279678,
+  "totalControls": 21722,
   "entries": [
     {
       "rank": 1,
@@ -51,7 +51,7 @@
       "ControlDescription": "Spikersuppa",
       "Kommune": "Oslo",
       "Fylke": "Oslo",
-      "visits": 183
+      "visits": 186
     },
     {
       "rank": 8,
@@ -65,7 +65,7 @@
       "ControlDescription": "Oslo S",
       "Kommune": "Oslo",
       "Fylke": "Oslo",
-      "visits": 172
+      "visits": 173
     },
     {
       "rank": 10,
@@ -79,28 +79,28 @@
       "ControlDescription": "Brygga",
       "Kommune": "Tønsberg",
       "Fylke": "Vestfold",
-      "visits": 158
+      "visits": 159
     },
     {
       "rank": 12,
-      "ControlDescription": "Slottsparken",
-      "Kommune": "Oslo",
-      "Fylke": "Oslo",
-      "visits": 156
-    },
-    {
-      "rank": 13,
       "ControlDescription": "Lindahlplan",
       "Kommune": "Tønsberg",
       "Fylke": "Vestfold",
-      "visits": 155
+      "visits": 158
     },
     {
       "rank": 13,
+      "ControlDescription": "Slottsparken",
+      "Kommune": "Oslo",
+      "Fylke": "Oslo",
+      "visits": 157
+    },
+    {
+      "rank": 14,
       "ControlDescription": "Minneparken",
       "Kommune": "Tønsberg",
       "Fylke": "Vestfold",
-      "visits": 155
+      "visits": 156
     },
     {
       "rank": 15,
@@ -114,199 +114,206 @@
       "ControlDescription": "Slottsparken 2",
       "Kommune": "Oslo",
       "Fylke": "Oslo",
-      "visits": 150
+      "visits": 151
     },
     {
       "rank": 16,
       "ControlDescription": "Esso-skogen 3",
       "Kommune": "Tønsberg",
       "Fylke": "Vestfold",
+      "visits": 151
+    },
+    {
+      "rank": 16,
+      "ControlDescription": "Borrehaugene",
+      "Kommune": "Horten",
+      "Fylke": "Vestfold",
+      "visits": 151
+    },
+    {
+      "rank": 19,
+      "ControlDescription": "Borrehaugene 2",
+      "Kommune": "Horten",
+      "Fylke": "Vestfold",
       "visits": 150
     },
     {
-      "rank": 18,
+      "rank": 19,
+      "ControlDescription": "Hortensskogen syd",
+      "Kommune": "Horten",
+      "Fylke": "Vestfold",
+      "visits": 150
+    },
+    {
+      "rank": 21,
+      "ControlDescription": "Bøkeskogen 3",
+      "Kommune": "Larvik",
+      "Fylke": "Vestfold",
+      "visits": 149
+    },
+    {
+      "rank": 21,
+      "ControlDescription": "Karljohansvern 2",
+      "Kommune": "Horten",
+      "Fylke": "Vestfold",
+      "visits": 149
+    },
+    {
+      "rank": 23,
       "ControlDescription": "Klavestad 4",
       "Kommune": "Sarpsborg",
       "Fylke": "Østfold",
       "visits": 148
     },
     {
-      "rank": 18,
-      "ControlDescription": "Hortensskogen syd",
-      "Kommune": "Horten",
-      "Fylke": "Vestfold",
-      "visits": 148
-    },
-    {
-      "rank": 18,
-      "ControlDescription": "Karljohansvern 2",
-      "Kommune": "Horten",
-      "Fylke": "Vestfold",
-      "visits": 148
-    },
-    {
-      "rank": 21,
-      "ControlDescription": "Borrehaugene",
+      "rank": 24,
+      "ControlDescription": "Kyststien 2",
       "Kommune": "Horten",
       "Fylke": "Vestfold",
       "visits": 147
     },
     {
-      "rank": 22,
-      "ControlDescription": "Borrehaugene 2",
-      "Kommune": "Horten",
-      "Fylke": "Vestfold",
-      "visits": 146
-    },
-    {
-      "rank": 23,
-      "ControlDescription": "Bøkeskogen 3",
-      "Kommune": "Larvik",
-      "Fylke": "Vestfold",
-      "visits": 145
-    },
-    {
-      "rank": 24,
+      "rank": 25,
       "ControlDescription": "Karljohansvern 1",
       "Kommune": "Horten",
       "Fylke": "Vestfold",
-      "visits": 144
-    },
-    {
-      "rank": 24,
-      "ControlDescription": "Kyststien 2",
-      "Kommune": "Horten",
-      "Fylke": "Vestfold",
-      "visits": 144
+      "visits": 145
     },
     {
       "rank": 26,
       "ControlDescription": "Kyststien 1",
       "Kommune": "Horten",
       "Fylke": "Vestfold",
-      "visits": 143
+      "visits": 144
     },
     {
       "rank": 26,
       "ControlDescription": "Alby",
       "Kommune": "Moss",
       "Fylke": "Østfold",
-      "visits": 143
+      "visits": 144
     },
     {
-      "rank": 28,
+      "rank": 26,
+      "ControlDescription": "Bøkeskogen 2",
+      "Kommune": "Larvik",
+      "Fylke": "Vestfold",
+      "visits": 144
+    },
+    {
+      "rank": 29,
       "ControlDescription": "Bromsveien",
       "Kommune": "Horten",
       "Fylke": "Vestfold",
-      "visits": 142
+      "visits": 143
     },
     {
       "rank": 29,
       "ControlDescription": "Hortenskogen",
       "Kommune": "Horten",
       "Fylke": "Vestfold",
-      "visits": 141
+      "visits": 143
     },
     {
-      "rank": 29,
+      "rank": 31,
       "ControlDescription": "Tønsberg 20",
       "Kommune": "Tønsberg",
+      "Fylke": "Vestfold",
+      "visits": 142
+    },
+    {
+      "rank": 32,
+      "ControlDescription": "Kyststien 5",
+      "Kommune": "Horten",
       "Fylke": "Vestfold",
       "visits": 141
     },
     {
-      "rank": 29,
+      "rank": 32,
       "ControlDescription": "Kala 3",
       "Kommune": "Sarpsborg",
       "Fylke": "Østfold",
       "visits": 141
     },
     {
-      "rank": 32,
-      "ControlDescription": "Bøkeskogen 2",
+      "rank": 34,
+      "ControlDescription": "Bøkeskogen 4",
       "Kommune": "Larvik",
       "Fylke": "Vestfold",
       "visits": 140
     },
     {
-      "rank": 33,
+      "rank": 35,
       "ControlDescription": "Ilene naturreservat 1",
       "Kommune": "Tønsberg",
       "Fylke": "Vestfold",
       "visits": 139
     },
     {
-      "rank": 34,
-      "ControlDescription": "Kyststien 5",
-      "Kommune": "Horten",
+      "rank": 36,
+      "ControlDescription": "Bøkeskogen 7",
+      "Kommune": "Larvik",
       "Fylke": "Vestfold",
       "visits": 138
     },
     {
-      "rank": 35,
+      "rank": 37,
       "ControlDescription": "Gunnarsbøparken",
       "Kommune": "Tønsberg",
       "Fylke": "Vestfold",
       "visits": 136
     },
     {
-      "rank": 35,
+      "rank": 37,
       "ControlDescription": "Grevestien",
       "Kommune": "Tønsberg",
       "Fylke": "Vestfold",
       "visits": 136
     },
     {
-      "rank": 35,
-      "ControlDescription": "Bøkeskogen 4",
-      "Kommune": "Larvik",
-      "Fylke": "Vestfold",
-      "visits": 136
-    },
-    {
-      "rank": 35,
+      "rank": 37,
       "ControlDescription": "Ilene naturreservat 2",
       "Kommune": "Tønsberg",
       "Fylke": "Vestfold",
       "visits": 136
     },
     {
-      "rank": 39,
+      "rank": 40,
       "ControlDescription": "Ilene Våtmarkssenter",
       "Kommune": "Tønsberg",
       "Fylke": "Vestfold",
       "visits": 135
     },
     {
-      "rank": 39,
+      "rank": 40,
+      "ControlDescription": "Bøkeskogen 5",
+      "Kommune": "Larvik",
+      "Fylke": "Vestfold",
+      "visits": 135
+    },
+    {
+      "rank": 40,
+      "ControlDescription": "Esso-skogen 1",
+      "Kommune": "Tønsberg",
+      "Fylke": "Vestfold",
+      "visits": 135
+    },
+    {
+      "rank": 40,
       "ControlDescription": "Kaldnes",
       "Kommune": "Tønsberg",
       "Fylke": "Vestfold",
       "visits": 135
     },
     {
-      "rank": 41,
-      "ControlDescription": "Bøkeskogen 7",
-      "Kommune": "Larvik",
-      "Fylke": "Vestfold",
-      "visits": 134
-    },
-    {
-      "rank": 41,
-      "ControlDescription": "Esso-skogen 1",
-      "Kommune": "Tønsberg",
-      "Fylke": "Vestfold",
-      "visits": 134
-    },
-    {
-      "rank": 41,
+      "rank": 44,
       "ControlDescription": "Klavestad 3",
       "Kommune": "Sarpsborg",
       "Fylke": "Østfold",
       "visits": 134
     },
     {
-      "rank": 44,
+      "rank": 45,
       "ControlDescription": "Haugar",
       "Kommune": "Tønsberg",
       "Fylke": "Vestfold",
@@ -314,1095 +321,1088 @@
     },
     {
       "rank": 45,
-      "ControlDescription": "Bøkeskogen 5",
-      "Kommune": "Larvik",
+      "ControlDescription": "Eikestranda",
+      "Kommune": "Horten",
+      "Fylke": "Vestfold",
+      "visits": 133
+    },
+    {
+      "rank": 47,
+      "ControlDescription": "Borrehaugene 3",
+      "Kommune": "Horten",
+      "Fylke": "Vestfold",
+      "visits": 132
+    },
+    {
+      "rank": 48,
+      "ControlDescription": "Korterød",
+      "Kommune": "Tønsberg",
       "Fylke": "Vestfold",
       "visits": 131
     },
     {
-      "rank": 46,
-      "ControlDescription": "Korterød",
-      "Kommune": "Tønsberg",
-      "Fylke": "Vestfold",
-      "visits": 130
-    },
-    {
-      "rank": 46,
-      "ControlDescription": "Eikestranda",
-      "Kommune": "Horten",
-      "Fylke": "Vestfold",
-      "visits": 130
-    },
-    {
-      "rank": 46,
-      "ControlDescription": "Tønsberg Kajakklubb",
-      "Kommune": "Tønsberg",
-      "Fylke": "Vestfold",
-      "visits": 130
-    },
-    {
-      "rank": 49,
+      "rank": 48,
       "ControlDescription": "Jarlsø 1",
       "Kommune": "Tønsberg",
       "Fylke": "Vestfold",
-      "visits": 129
+      "visits": 131
     },
     {
-      "rank": 49,
-      "ControlDescription": "Lystlunden 2",
-      "Kommune": "Horten",
+      "rank": 48,
+      "ControlDescription": "Tønsberg Kajakklubb",
+      "Kommune": "Tønsberg",
       "Fylke": "Vestfold",
-      "visits": 129
+      "visits": 131
     },
     {
       "rank": 51,
       "ControlDescription": "Jarlsø 2",
       "Kommune": "Tønsberg",
       "Fylke": "Vestfold",
-      "visits": 128
+      "visits": 130
     },
     {
       "rank": 51,
       "ControlDescription": "Jarlsø 3",
       "Kommune": "Tønsberg",
       "Fylke": "Vestfold",
-      "visits": 128
+      "visits": 130
     },
     {
       "rank": 51,
-      "ControlDescription": "Borrehaugene 3",
+      "ControlDescription": "Lystlunden 2",
       "Kommune": "Horten",
+      "Fylke": "Vestfold",
+      "visits": 130
+    },
+    {
+      "rank": 51,
+      "ControlDescription": "Kyststien 3",
+      "Kommune": "Horten",
+      "Fylke": "Vestfold",
+      "visits": 130
+    },
+    {
+      "rank": 55,
+      "ControlDescription": "Ringshaug",
+      "Kommune": "Tønsberg",
+      "Fylke": "Vestfold",
+      "visits": 129
+    },
+    {
+      "rank": 55,
+      "ControlDescription": "Jarlsø",
+      "Kommune": "Tønsberg",
+      "Fylke": "Vestfold",
+      "visits": 129
+    },
+    {
+      "rank": 55,
+      "ControlDescription": "Bøkeskogen 6",
+      "Kommune": "Larvik",
+      "Fylke": "Vestfold",
+      "visits": 129
+    },
+    {
+      "rank": 55,
+      "ControlDescription": "Jarlsø 4",
+      "Kommune": "Tønsberg",
+      "Fylke": "Vestfold",
+      "visits": 129
+    },
+    {
+      "rank": 59,
+      "ControlDescription": "Esso-skogen 2",
+      "Kommune": "Tønsberg",
       "Fylke": "Vestfold",
       "visits": 128
     },
     {
-      "rank": 54,
-      "ControlDescription": "Esso-skogen 2",
-      "Kommune": "Tønsberg",
-      "Fylke": "Vestfold",
-      "visits": 127
-    },
-    {
-      "rank": 54,
-      "ControlDescription": "Ringshaug",
-      "Kommune": "Tønsberg",
-      "Fylke": "Vestfold",
-      "visits": 127
-    },
-    {
-      "rank": 54,
-      "ControlDescription": "Jarlsø",
-      "Kommune": "Tønsberg",
-      "Fylke": "Vestfold",
-      "visits": 127
-    },
-    {
-      "rank": 54,
-      "ControlDescription": "Kyststien 3",
-      "Kommune": "Horten",
-      "Fylke": "Vestfold",
-      "visits": 127
-    },
-    {
-      "rank": 54,
-      "ControlDescription": "Jarlsø 4",
-      "Kommune": "Tønsberg",
-      "Fylke": "Vestfold",
-      "visits": 127
-    },
-    {
       "rank": 59,
-      "ControlDescription": "Vallø",
-      "Kommune": "Tønsberg",
-      "Fylke": "Vestfold",
-      "visits": 126
-    },
-    {
-      "rank": 59,
-      "ControlDescription": "Hjertnes",
-      "Kommune": "Sandefjord",
-      "Fylke": "Vestfold",
-      "visits": 126
+      "ControlDescription": "Tøihusplassen",
+      "Kommune": "Fredrikstad",
+      "Fylke": "Østfold",
+      "visits": 128
     },
     {
       "rank": 61,
-      "ControlDescription": "Ringshaug 6",
-      "Kommune": "Tønsberg",
-      "Fylke": "Vestfold",
-      "visits": 125
+      "ControlDescription": "Prins Fredriks bastion",
+      "Kommune": "Fredrikstad",
+      "Fylke": "Østfold",
+      "visits": 127
     },
     {
       "rank": 61,
       "ControlDescription": "Albystranda",
       "Kommune": "Moss",
       "Fylke": "Østfold",
-      "visits": 125
+      "visits": 127
     },
     {
       "rank": 61,
-      "ControlDescription": "Bøkeskogen 6",
+      "ControlDescription": "Borrehaugene 1",
+      "Kommune": "Horten",
+      "Fylke": "Vestfold",
+      "visits": 127
+    },
+    {
+      "rank": 61,
+      "ControlDescription": "Slottsfjellet",
+      "Kommune": "Tønsberg",
+      "Fylke": "Vestfold",
+      "visits": 127
+    },
+    {
+      "rank": 65,
+      "ControlDescription": "Vallø",
+      "Kommune": "Tønsberg",
+      "Fylke": "Vestfold",
+      "visits": 126
+    },
+    {
+      "rank": 65,
+      "ControlDescription": "Bøkeskogen 1",
       "Kommune": "Larvik",
       "Fylke": "Vestfold",
-      "visits": 125
+      "visits": 126
     },
     {
-      "rank": 61,
+      "rank": 65,
       "ControlDescription": "Ringshaug 5",
       "Kommune": "Tønsberg",
       "Fylke": "Vestfold",
-      "visits": 125
+      "visits": 126
     },
     {
       "rank": 65,
-      "ControlDescription": "Kyststien 4",
-      "Kommune": "Horten",
+      "ControlDescription": "Teieskogen 1",
+      "Kommune": "Færder",
       "Fylke": "Vestfold",
-      "visits": 124
-    },
-    {
-      "rank": 65,
-      "ControlDescription": "Tøihusplassen",
-      "Kommune": "Fredrikstad",
-      "Fylke": "Østfold",
-      "visits": 124
+      "visits": 126
     },
     {
       "rank": 65,
       "ControlDescription": "Galleri Klavestad",
       "Kommune": "Fredrikstad",
       "Fylke": "Østfold",
-      "visits": 124
+      "visits": 126
     },
     {
-      "rank": 68,
+      "rank": 65,
+      "ControlDescription": "Hjertnes",
+      "Kommune": "Sandefjord",
+      "Fylke": "Vestfold",
+      "visits": 126
+    },
+    {
+      "rank": 71,
+      "ControlDescription": "Kyststien 4",
+      "Kommune": "Horten",
+      "Fylke": "Vestfold",
+      "visits": 125
+    },
+    {
+      "rank": 71,
+      "ControlDescription": "Ringshaug 6",
+      "Kommune": "Tønsberg",
+      "Fylke": "Vestfold",
+      "visits": 125
+    },
+    {
+      "rank": 71,
       "ControlDescription": "Teieskogen 4",
       "Kommune": "Færder",
       "Fylke": "Vestfold",
-      "visits": 123
+      "visits": 125
     },
     {
-      "rank": 68,
-      "ControlDescription": "Prins Fredriks bastion",
-      "Kommune": "Fredrikstad",
-      "Fylke": "Østfold",
-      "visits": 123
-    },
-    {
-      "rank": 68,
-      "ControlDescription": "Borrehaugene 1",
-      "Kommune": "Horten",
-      "Fylke": "Vestfold",
-      "visits": 123
-    },
-    {
-      "rank": 68,
-      "ControlDescription": "Kyststien 2",
-      "Kommune": "Horten",
-      "Fylke": "Vestfold",
-      "visits": 123
-    },
-    {
-      "rank": 68,
-      "ControlDescription": "Teieskogen 1",
-      "Kommune": "Færder",
-      "Fylke": "Vestfold",
-      "visits": 123
-    },
-    {
-      "rank": 73,
-      "ControlDescription": "Bøkeskogen 1",
-      "Kommune": "Larvik",
-      "Fylke": "Vestfold",
-      "visits": 122
-    },
-    {
-      "rank": 73,
+      "rank": 71,
       "ControlDescription": "Teie Skole",
       "Kommune": "Færder",
       "Fylke": "Vestfold",
-      "visits": 122
+      "visits": 125
     },
     {
-      "rank": 73,
-      "ControlDescription": "Slottsfjellet",
-      "Kommune": "Tønsberg",
+      "rank": 75,
+      "ControlDescription": "Kyststien 2",
+      "Kommune": "Horten",
       "Fylke": "Vestfold",
-      "visits": 122
+      "visits": 124
+    },
+    {
+      "rank": 76,
+      "ControlDescription": "Rosanesparken",
+      "Kommune": "Færder",
+      "Fylke": "Vestfold",
+      "visits": 123
     },
     {
       "rank": 76,
       "ControlDescription": "Teieskogen 3",
       "Kommune": "Færder",
       "Fylke": "Vestfold",
-      "visits": 121
-    },
-    {
-      "rank": 76,
-      "ControlDescription": "Tallakshavn",
-      "Kommune": "Sandefjord",
-      "Fylke": "Vestfold",
-      "visits": 121
+      "visits": 123
     },
     {
       "rank": 76,
       "ControlDescription": "Teieskogen 6",
       "Kommune": "Færder",
       "Fylke": "Vestfold",
-      "visits": 121
+      "visits": 123
     },
     {
       "rank": 76,
       "ControlDescription": "Prins Christians bastion",
       "Kommune": "Fredrikstad",
       "Fylke": "Østfold",
-      "visits": 121
+      "visits": 123
     },
     {
-      "rank": 76,
-      "ControlDescription": "Kyststien 1",
-      "Kommune": "Horten",
-      "Fylke": "Vestfold",
-      "visits": 121
-    },
-    {
-      "rank": 76,
-      "ControlDescription": "Lystlunden",
-      "Kommune": "Horten",
-      "Fylke": "Vestfold",
-      "visits": 121
-    },
-    {
-      "rank": 82,
+      "rank": 80,
       "ControlDescription": "Prinsesse Charlottes bastion",
       "Kommune": "Fredrikstad",
       "Fylke": "Østfold",
+      "visits": 122
+    },
+    {
+      "rank": 80,
+      "ControlDescription": "Tallakshavn",
+      "Kommune": "Sandefjord",
+      "Fylke": "Vestfold",
+      "visits": 122
+    },
+    {
+      "rank": 80,
+      "ControlDescription": "Husvik 4",
+      "Kommune": "Tønsberg",
+      "Fylke": "Vestfold",
+      "visits": 122
+    },
+    {
+      "rank": 80,
+      "ControlDescription": "Rosahaugparken",
+      "Kommune": "Tønsberg",
+      "Fylke": "Vestfold",
+      "visits": 122
+    },
+    {
+      "rank": 80,
+      "ControlDescription": "Kyststien 1",
+      "Kommune": "Horten",
+      "Fylke": "Vestfold",
+      "visits": 122
+    },
+    {
+      "rank": 80,
+      "ControlDescription": "Lystlunden",
+      "Kommune": "Horten",
+      "Fylke": "Vestfold",
+      "visits": 122
+    },
+    {
+      "rank": 86,
+      "ControlDescription": "Alby 2",
+      "Kommune": "Moss",
+      "Fylke": "Østfold",
+      "visits": 121
+    },
+    {
+      "rank": 86,
+      "ControlDescription": "Kyststien 3",
+      "Kommune": "Horten",
+      "Fylke": "Vestfold",
+      "visits": 121
+    },
+    {
+      "rank": 88,
+      "ControlDescription": "N. Trubervik",
+      "Kommune": "Sandefjord",
+      "Fylke": "Vestfold",
       "visits": 120
     },
     {
-      "rank": 82,
-      "ControlDescription": "Kyststien 3",
+      "rank": 88,
+      "ControlDescription": "Horten havn",
       "Kommune": "Horten",
       "Fylke": "Vestfold",
       "visits": 120
     },
     {
-      "rank": 84,
-      "ControlDescription": "Rosanesparken",
-      "Kommune": "Færder",
+      "rank": 90,
+      "ControlDescription": "Edvard Munch",
+      "Kommune": "Horten",
       "Fylke": "Vestfold",
       "visits": 119
     },
     {
-      "rank": 84,
-      "ControlDescription": "Alby 2",
-      "Kommune": "Moss",
-      "Fylke": "Østfold",
-      "visits": 119
-    },
-    {
-      "rank": 84,
+      "rank": 90,
       "ControlDescription": "Aker Brygge",
       "Kommune": "Oslo",
       "Fylke": "Oslo",
       "visits": 119
     },
     {
-      "rank": 84,
-      "ControlDescription": "N. Trubervik",
-      "Kommune": "Sandefjord",
+      "rank": 90,
+      "ControlDescription": "Birkely",
+      "Kommune": "Horten",
       "Fylke": "Vestfold",
       "visits": 119
     },
     {
-      "rank": 84,
+      "rank": 90,
+      "ControlDescription": "Langgrunn",
+      "Kommune": "Horten",
+      "Fylke": "Vestfold",
+      "visits": 119
+    },
+    {
+      "rank": 90,
       "ControlDescription": "Hjertnesskogen 1",
       "Kommune": "Sandefjord",
       "Fylke": "Vestfold",
       "visits": 119
     },
     {
-      "rank": 84,
-      "ControlDescription": "Husvik 4",
-      "Kommune": "Tønsberg",
-      "Fylke": "Vestfold",
-      "visits": 119
-    },
-    {
-      "rank": 84,
-      "ControlDescription": "Rosahaugparken",
-      "Kommune": "Tønsberg",
-      "Fylke": "Vestfold",
-      "visits": 119
-    },
-    {
-      "rank": 84,
-      "ControlDescription": "Horten havn",
-      "Kommune": "Horten",
-      "Fylke": "Vestfold",
-      "visits": 119
-    },
-    {
-      "rank": 92,
+      "rank": 90,
       "ControlDescription": "Badeparken 1",
+      "Kommune": "Sandefjord",
+      "Fylke": "Vestfold",
+      "visits": 119
+    },
+    {
+      "rank": 90,
+      "ControlDescription": "Teieskogen 7",
+      "Kommune": "Færder",
+      "Fylke": "Vestfold",
+      "visits": 119
+    },
+    {
+      "rank": 97,
+      "ControlDescription": "Vollgrav, Gamlebyen syd",
+      "Kommune": "Fredrikstad",
+      "Fylke": "Østfold",
+      "visits": 118
+    },
+    {
+      "rank": 97,
+      "ControlDescription": "Strandvika",
       "Kommune": "Sandefjord",
       "Fylke": "Vestfold",
       "visits": 118
     },
     {
-      "rank": 93,
-      "ControlDescription": "Strandvika",
-      "Kommune": "Sandefjord",
-      "Fylke": "Vestfold",
-      "visits": 117
-    },
-    {
-      "rank": 93,
-      "ControlDescription": "Teieskogen 7",
-      "Kommune": "Færder",
-      "Fylke": "Vestfold",
-      "visits": 117
-    },
-    {
-      "rank": 95,
-      "ControlDescription": "Vollgrav, Gamlebyen syd",
-      "Kommune": "Fredrikstad",
-      "Fylke": "Østfold",
-      "visits": 116
-    },
-    {
-      "rank": 95,
-      "ControlDescription": "Langgrunn",
-      "Kommune": "Horten",
-      "Fylke": "Vestfold",
-      "visits": 116
-    },
-    {
-      "rank": 97,
+      "rank": 99,
       "ControlDescription": "Teieskogen 5",
       "Kommune": "Færder",
       "Fylke": "Vestfold",
-      "visits": 115
+      "visits": 117
     },
     {
-      "rank": 97,
-      "ControlDescription": "Edvard Munch",
-      "Kommune": "Horten",
-      "Fylke": "Vestfold",
-      "visits": 115
-    },
-    {
-      "rank": 97,
-      "ControlDescription": "Birkely",
-      "Kommune": "Horten",
-      "Fylke": "Vestfold",
-      "visits": 115
-    },
-    {
-      "rank": 97,
-      "ControlDescription": "Raffeneri",
-      "Kommune": "Tønsberg",
-      "Fylke": "Vestfold",
-      "visits": 115
-    },
-    {
-      "rank": 101,
-      "ControlDescription": "Badeparken 2",
-      "Kommune": "Sandefjord",
-      "Fylke": "Vestfold",
-      "visits": 114
-    },
-    {
-      "rank": 101,
-      "ControlDescription": "Yksnøy Post 1",
-      "Kommune": "Sandefjord",
-      "Fylke": "Vestfold",
-      "visits": 114
-    },
-    {
-      "rank": 101,
-      "ControlDescription": "Skallevoldstranda 2",
-      "Kommune": "Tønsberg",
-      "Fylke": "Vestfold",
-      "visits": 114
-    },
-    {
-      "rank": 101,
+      "rank": 100,
       "ControlDescription": "Slagen 1",
       "Kommune": "Tønsberg",
       "Fylke": "Vestfold",
+      "visits": 116
+    },
+    {
+      "rank": 100,
+      "ControlDescription": "Raffeneri",
+      "Kommune": "Tønsberg",
+      "Fylke": "Vestfold",
+      "visits": 116
+    },
+    {
+      "rank": 102,
+      "ControlDescription": "Badeparken 2",
+      "Kommune": "Sandefjord",
+      "Fylke": "Vestfold",
+      "visits": 115
+    },
+    {
+      "rank": 102,
+      "ControlDescription": "Rosanes 1",
+      "Kommune": "Færder",
+      "Fylke": "Vestfold",
+      "visits": 115
+    },
+    {
+      "rank": 102,
+      "ControlDescription": "Yksnøy Post 1",
+      "Kommune": "Sandefjord",
+      "Fylke": "Vestfold",
+      "visits": 115
+    },
+    {
+      "rank": 102,
+      "ControlDescription": "Indre Havn 1",
+      "Kommune": "Horten",
+      "Fylke": "Vestfold",
+      "visits": 115
+    },
+    {
+      "rank": 102,
+      "ControlDescription": "Skallevoldstranda 2",
+      "Kommune": "Tønsberg",
+      "Fylke": "Vestfold",
+      "visits": 115
+    },
+    {
+      "rank": 102,
+      "ControlDescription": "Speiderhuset",
+      "Kommune": "Færder",
+      "Fylke": "Vestfold",
+      "visits": 115
+    },
+    {
+      "rank": 102,
+      "ControlDescription": "Rosanes 3",
+      "Kommune": "Færder",
+      "Fylke": "Vestfold",
+      "visits": 115
+    },
+    {
+      "rank": 102,
+      "ControlDescription": "Åsgårdstrand Badeplass",
+      "Kommune": "Horten",
+      "Fylke": "Vestfold",
+      "visits": 115
+    },
+    {
+      "rank": 110,
+      "ControlDescription": "Skallevoldstranda",
+      "Kommune": "Tønsberg",
+      "Fylke": "Vestfold",
       "visits": 114
     },
     {
-      "rank": 101,
+      "rank": 110,
+      "ControlDescription": "Rosanes 2",
+      "Kommune": "Færder",
+      "Fylke": "Vestfold",
+      "visits": 114
+    },
+    {
+      "rank": 110,
+      "ControlDescription": "Trubervik",
+      "Kommune": "Sandefjord",
+      "Fylke": "Vestfold",
+      "visits": 114
+    },
+    {
+      "rank": 110,
       "ControlDescription": "Hevingen 2",
       "Kommune": "Sarpsborg",
       "Fylke": "Østfold",
       "visits": 114
     },
     {
-      "rank": 101,
-      "ControlDescription": "Rosanes 3",
-      "Kommune": "Færder",
-      "Fylke": "Vestfold",
-      "visits": 114
-    },
-    {
-      "rank": 107,
-      "ControlDescription": "Skallevoldstranda",
-      "Kommune": "Tønsberg",
-      "Fylke": "Vestfold",
-      "visits": 113
-    },
-    {
-      "rank": 107,
-      "ControlDescription": "Rosanes 1",
-      "Kommune": "Færder",
-      "Fylke": "Vestfold",
-      "visits": 113
-    },
-    {
-      "rank": 107,
-      "ControlDescription": "Rosanes 2",
-      "Kommune": "Færder",
-      "Fylke": "Vestfold",
-      "visits": 113
-    },
-    {
-      "rank": 107,
-      "ControlDescription": "Trubervik",
-      "Kommune": "Sandefjord",
-      "Fylke": "Vestfold",
-      "visits": 113
-    },
-    {
-      "rank": 107,
-      "ControlDescription": "Speiderhuset",
-      "Kommune": "Færder",
-      "Fylke": "Vestfold",
-      "visits": 113
-    },
-    {
-      "rank": 112,
-      "ControlDescription": "Mølen 3",
-      "Kommune": "Larvik",
-      "Fylke": "Vestfold",
-      "visits": 112
-    },
-    {
-      "rank": 112,
-      "ControlDescription": "Klavestad 2",
-      "Kommune": "Sarpsborg",
-      "Fylke": "Østfold",
-      "visits": 112
-    },
-    {
-      "rank": 112,
+      "rank": 110,
       "ControlDescription": "Sjøbadet",
       "Kommune": "Moss",
       "Fylke": "Østfold",
-      "visits": 112
-    },
-    {
-      "rank": 115,
-      "ControlDescription": "Sandefjord kirke",
-      "Kommune": "Sandefjord",
-      "Fylke": "Vestfold",
-      "visits": 111
-    },
-    {
-      "rank": 115,
-      "ControlDescription": "Indre Havn 1",
-      "Kommune": "Horten",
-      "Fylke": "Vestfold",
-      "visits": 111
-    },
-    {
-      "rank": 115,
-      "ControlDescription": "Ertsvika",
-      "Kommune": "Sandefjord",
-      "Fylke": "Vestfold",
-      "visits": 111
-    },
-    {
-      "rank": 115,
-      "ControlDescription": "Dulpen",
-      "Kommune": "Holmestrand",
-      "Fylke": "Vestfold",
-      "visits": 111
+      "visits": 114
     },
     {
       "rank": 115,
       "ControlDescription": "Greveskogen 2",
       "Kommune": "Tønsberg",
       "Fylke": "Vestfold",
-      "visits": 111
+      "visits": 113
     },
     {
       "rank": 115,
       "ControlDescription": "Kanalen 2",
       "Kommune": "Moss",
       "Fylke": "Østfold",
-      "visits": 111
+      "visits": 113
     },
     {
-      "rank": 121,
-      "ControlDescription": "Mølen 2",
+      "rank": 117,
+      "ControlDescription": "Mølen 3",
       "Kommune": "Larvik",
       "Fylke": "Vestfold",
-      "visits": 110
+      "visits": 112
     },
     {
-      "rank": 121,
+      "rank": 117,
+      "ControlDescription": "Klavestad 2",
+      "Kommune": "Sarpsborg",
+      "Fylke": "Østfold",
+      "visits": 112
+    },
+    {
+      "rank": 117,
+      "ControlDescription": "Sandefjord kirke",
+      "Kommune": "Sandefjord",
+      "Fylke": "Vestfold",
+      "visits": 112
+    },
+    {
+      "rank": 117,
+      "ControlDescription": "Ertsvika",
+      "Kommune": "Sandefjord",
+      "Fylke": "Vestfold",
+      "visits": 112
+    },
+    {
+      "rank": 117,
       "ControlDescription": "Teieskogen 8",
       "Kommune": "Færder",
       "Fylke": "Vestfold",
-      "visits": 110
+      "visits": 112
     },
     {
-      "rank": 123,
-      "ControlDescription": "Seiler'n",
-      "Kommune": "Sandefjord",
+      "rank": 122,
+      "ControlDescription": "Dulpen",
+      "Kommune": "Holmestrand",
       "Fylke": "Vestfold",
-      "visits": 109
-    },
-    {
-      "rank": 123,
-      "ControlDescription": "Fjærholmen",
-      "Kommune": "Tønsberg",
-      "Fylke": "Vestfold",
-      "visits": 109
-    },
-    {
-      "rank": 123,
-      "ControlDescription": "Folehavna",
-      "Kommune": "Sandefjord",
-      "Fylke": "Vestfold",
-      "visits": 109
+      "visits": 111
     },
     {
       "rank": 123,
       "ControlDescription": "Yksnøy Post 4",
       "Kommune": "Sandefjord",
       "Fylke": "Vestfold",
-      "visits": 109
+      "visits": 110
     },
     {
       "rank": 123,
-      "ControlDescription": "Åsgårdstrand Badeplass",
-      "Kommune": "Horten",
+      "ControlDescription": "Gangbroa",
+      "Kommune": "Fredrikstad",
+      "Fylke": "Østfold",
+      "visits": 110
+    },
+    {
+      "rank": 123,
+      "ControlDescription": "Mølen 2",
+      "Kommune": "Larvik",
+      "Fylke": "Vestfold",
+      "visits": 110
+    },
+    {
+      "rank": 123,
+      "ControlDescription": "Husvik 5",
+      "Kommune": "Tønsberg",
+      "Fylke": "Vestfold",
+      "visits": 110
+    },
+    {
+      "rank": 127,
+      "ControlDescription": "Seiler'n",
+      "Kommune": "Sandefjord",
       "Fylke": "Vestfold",
       "visits": 109
     },
     {
-      "rank": 128,
+      "rank": 127,
+      "ControlDescription": "Fjærholmen",
+      "Kommune": "Tønsberg",
+      "Fylke": "Vestfold",
+      "visits": 109
+    },
+    {
+      "rank": 127,
+      "ControlDescription": "Folehavna",
+      "Kommune": "Sandefjord",
+      "Fylke": "Vestfold",
+      "visits": 109
+    },
+    {
+      "rank": 130,
       "ControlDescription": "Hjertnesskogen 4",
       "Kommune": "Sandefjord",
       "Fylke": "Vestfold",
       "visits": 108
     },
     {
-      "rank": 128,
+      "rank": 130,
       "ControlDescription": "Vesterøya, Folehavna fort",
       "Kommune": "Sandefjord",
       "Fylke": "Vestfold",
       "visits": 108
     },
     {
-      "rank": 128,
+      "rank": 130,
+      "ControlDescription": "Slagenhallen",
+      "Kommune": "Tønsberg",
+      "Fylke": "Vestfold",
+      "visits": 108
+    },
+    {
+      "rank": 130,
       "ControlDescription": "Operaen",
       "Kommune": "Oslo",
       "Fylke": "Oslo",
       "visits": 108
     },
     {
-      "rank": 128,
+      "rank": 130,
       "ControlDescription": "Tjuvholmen",
       "Kommune": "Oslo",
       "Fylke": "Oslo",
       "visits": 108
     },
     {
-      "rank": 128,
+      "rank": 130,
+      "ControlDescription": "Yksnøy Post 3",
+      "Kommune": "Sandefjord",
+      "Fylke": "Vestfold",
+      "visits": 108
+    },
+    {
+      "rank": 130,
+      "ControlDescription": "Indre Havn 2",
+      "Kommune": "Horten",
+      "Fylke": "Vestfold",
+      "visits": 108
+    },
+    {
+      "rank": 130,
       "ControlDescription": "Fjærholmen 1",
       "Kommune": "Færder",
       "Fylke": "Vestfold",
       "visits": 108
     },
     {
-      "rank": 133,
+      "rank": 130,
+      "ControlDescription": "Tønsberg Tønne",
+      "Kommune": "Sandefjord",
+      "Fylke": "Vestfold",
+      "visits": 108
+    },
+    {
+      "rank": 139,
       "ControlDescription": "Youngstorget",
       "Kommune": "Oslo",
       "Fylke": "Oslo",
       "visits": 107
     },
     {
-      "rank": 133,
-      "ControlDescription": "Yksnøy Post 3",
-      "Kommune": "Sandefjord",
-      "Fylke": "Vestfold",
-      "visits": 107
-    },
-    {
-      "rank": 133,
-      "ControlDescription": "Gangbroa",
-      "Kommune": "Fredrikstad",
+      "rank": 139,
+      "ControlDescription": "Fleischerbrygge 3",
+      "Kommune": "Moss",
       "Fylke": "Østfold",
       "visits": 107
     },
     {
-      "rank": 133,
-      "ControlDescription": "Tønsberg Tønne",
-      "Kommune": "Sandefjord",
-      "Fylke": "Vestfold",
-      "visits": 107
-    },
-    {
-      "rank": 133,
-      "ControlDescription": "Husvik 5",
+      "rank": 141,
+      "ControlDescription": "Tønsberg 7",
       "Kommune": "Tønsberg",
       "Fylke": "Vestfold",
-      "visits": 107
+      "visits": 106
     },
     {
-      "rank": 138,
+      "rank": 141,
+      "ControlDescription": "Dronningensgate",
+      "Kommune": "Moss",
+      "Fylke": "Østfold",
+      "visits": 106
+    },
+    {
+      "rank": 141,
+      "ControlDescription": "Kirkeparken",
+      "Kommune": "Moss",
+      "Fylke": "Østfold",
+      "visits": 106
+    },
+    {
+      "rank": 141,
+      "ControlDescription": "Knutsrød",
+      "Kommune": "Horten",
+      "Fylke": "Vestfold",
+      "visits": 106
+    },
+    {
+      "rank": 141,
       "ControlDescription": "Botanisk hage  4",
       "Kommune": "Oslo",
       "Fylke": "Oslo",
       "visits": 106
     },
     {
-      "rank": 139,
-      "ControlDescription": "Tønsberg 7",
-      "Kommune": "Tønsberg",
-      "Fylke": "Vestfold",
+      "rank": 141,
+      "ControlDescription": "Alby 5",
+      "Kommune": "Moss",
+      "Fylke": "Østfold",
+      "visits": 106
+    },
+    {
+      "rank": 141,
+      "ControlDescription": "Moss kirke",
+      "Kommune": "Moss",
+      "Fylke": "Østfold",
+      "visits": 106
+    },
+    {
+      "rank": 148,
+      "ControlDescription": "Reierbukta",
+      "Kommune": "Moss",
+      "Fylke": "Østfold",
       "visits": 105
     },
     {
-      "rank": 139,
-      "ControlDescription": "Slagenhallen",
-      "Kommune": "Tønsberg",
-      "Fylke": "Vestfold",
-      "visits": 105
-    },
-    {
-      "rank": 139,
+      "rank": 148,
       "ControlDescription": "Folehavna Post 4",
       "Kommune": "Sandefjord",
       "Fylke": "Vestfold",
       "visits": 105
     },
     {
-      "rank": 139,
+      "rank": 148,
+      "ControlDescription": "Teieskogen 2",
+      "Kommune": "Færder",
+      "Fylke": "Vestfold",
+      "visits": 105
+    },
+    {
+      "rank": 148,
       "ControlDescription": "Fjærholmen 3",
       "Kommune": "Færder",
       "Fylke": "Vestfold",
       "visits": 105
     },
     {
-      "rank": 139,
+      "rank": 148,
       "ControlDescription": "Grev Wedels plass",
       "Kommune": "Oslo",
       "Fylke": "Oslo",
       "visits": 105
     },
     {
-      "rank": 139,
+      "rank": 148,
       "ControlDescription": "Folehavna Post 5",
       "Kommune": "Sandefjord",
       "Fylke": "Vestfold",
       "visits": 105
     },
     {
-      "rank": 145,
+      "rank": 148,
+      "ControlDescription": "Alby 3",
+      "Kommune": "Moss",
+      "Fylke": "Østfold",
+      "visits": 105
+    },
+    {
+      "rank": 155,
       "ControlDescription": "Akebakke",
       "Kommune": "Tønsberg",
       "Fylke": "Vestfold",
       "visits": 104
     },
     {
-      "rank": 145,
-      "ControlDescription": "Fleischerbrygge 3",
+      "rank": 155,
+      "ControlDescription": "Tønsberg 8",
+      "Kommune": "Tønsberg",
+      "Fylke": "Vestfold",
+      "visits": 104
+    },
+    {
+      "rank": 155,
+      "ControlDescription": "Fleischerbrygge 4",
       "Kommune": "Moss",
       "Fylke": "Østfold",
       "visits": 104
     },
     {
-      "rank": 145,
+      "rank": 155,
+      "ControlDescription": "Slagen 2",
+      "Kommune": "Tønsberg",
+      "Fylke": "Vestfold",
+      "visits": 104
+    },
+    {
+      "rank": 155,
       "ControlDescription": "Frodeåsen",
       "Kommune": "Tønsberg",
       "Fylke": "Vestfold",
       "visits": 104
     },
     {
-      "rank": 145,
+      "rank": 155,
+      "ControlDescription": "Yksnøy Post 2",
+      "Kommune": "Sandefjord",
+      "Fylke": "Vestfold",
+      "visits": 104
+    },
+    {
+      "rank": 155,
       "ControlDescription": "Botanisk Hage",
       "Kommune": "Oslo",
       "Fylke": "Oslo",
       "visits": 104
     },
     {
-      "rank": 145,
-      "ControlDescription": "Knutsrød",
-      "Kommune": "Horten",
-      "Fylke": "Vestfold",
+      "rank": 155,
+      "ControlDescription": "Albyskogen",
+      "Kommune": "Moss",
+      "Fylke": "Østfold",
       "visits": 104
     },
     {
-      "rank": 145,
+      "rank": 155,
       "ControlDescription": "UiT 1",
       "Kommune": "Tromsø",
       "Fylke": "Troms",
       "visits": 104
     },
     {
-      "rank": 145,
-      "ControlDescription": "Indre Havn 2",
+      "rank": 155,
+      "ControlDescription": "Hortenmarka 20",
       "Kommune": "Horten",
       "Fylke": "Vestfold",
       "visits": 104
     },
     {
-      "rank": 145,
-      "ControlDescription": "Alby 5",
-      "Kommune": "Moss",
-      "Fylke": "Østfold",
-      "visits": 104
-    },
-    {
-      "rank": 145,
+      "rank": 155,
       "ControlDescription": "Botanisk hage  2",
       "Kommune": "Oslo",
       "Fylke": "Oslo",
       "visits": 104
     },
     {
-      "rank": 154,
-      "ControlDescription": "Dronningensgate",
+      "rank": 155,
+      "ControlDescription": "Eik 1",
+      "Kommune": "Tønsberg",
+      "Fylke": "Vestfold",
+      "visits": 104
+    },
+    {
+      "rank": 167,
+      "ControlDescription": "Hortenmarka 8",
+      "Kommune": "Horten",
+      "Fylke": "Vestfold",
+      "visits": 103
+    },
+    {
+      "rank": 167,
+      "ControlDescription": "Alby 4",
       "Kommune": "Moss",
       "Fylke": "Østfold",
       "visits": 103
     },
     {
-      "rank": 154,
-      "ControlDescription": "Yksnøy Post 2",
+      "rank": 167,
+      "ControlDescription": "Kanalen 1",
+      "Kommune": "Moss",
+      "Fylke": "Østfold",
+      "visits": 103
+    },
+    {
+      "rank": 167,
+      "ControlDescription": "Preståsen",
       "Kommune": "Sandefjord",
       "Fylke": "Vestfold",
       "visits": 103
     },
     {
-      "rank": 154,
-      "ControlDescription": "Kirkeparken",
-      "Kommune": "Moss",
-      "Fylke": "Østfold",
-      "visits": 103
-    },
-    {
-      "rank": 154,
-      "ControlDescription": "Albyskogen",
-      "Kommune": "Moss",
-      "Fylke": "Østfold",
-      "visits": 103
-    },
-    {
-      "rank": 154,
-      "ControlDescription": "Teieskogen 2",
-      "Kommune": "Færder",
+      "rank": 167,
+      "ControlDescription": "Yksnøy Post 5",
+      "Kommune": "Sandefjord",
       "Fylke": "Vestfold",
       "visits": 103
     },
     {
-      "rank": 154,
+      "rank": 167,
       "ControlDescription": "Mølen 5",
       "Kommune": "Larvik",
       "Fylke": "Vestfold",
       "visits": 103
     },
     {
-      "rank": 154,
-      "ControlDescription": "Alby 3",
-      "Kommune": "Moss",
-      "Fylke": "Østfold",
-      "visits": 103
-    },
-    {
-      "rank": 154,
+      "rank": 167,
       "ControlDescription": "Husøy",
       "Kommune": "Færder",
       "Fylke": "Vestfold",
       "visits": 103
     },
     {
-      "rank": 162,
-      "ControlDescription": "Tønsberg 8",
-      "Kommune": "Tønsberg",
-      "Fylke": "Vestfold",
+      "rank": 174,
+      "ControlDescription": "Fleischerbrygge 5",
+      "Kommune": "Moss",
+      "Fylke": "Østfold",
       "visits": 102
     },
     {
-      "rank": 162,
-      "ControlDescription": "Slagen 2",
-      "Kommune": "Tønsberg",
-      "Fylke": "Vestfold",
-      "visits": 102
-    },
-    {
-      "rank": 162,
-      "ControlDescription": "Hortenmarka 8",
+      "rank": 174,
+      "ControlDescription": "Sølvkrona",
       "Kommune": "Horten",
       "Fylke": "Vestfold",
       "visits": 102
     },
     {
-      "rank": 162,
-      "ControlDescription": "Reierbukta",
-      "Kommune": "Moss",
-      "Fylke": "Østfold",
-      "visits": 102
-    },
-    {
-      "rank": 162,
-      "ControlDescription": "Alby 4",
-      "Kommune": "Moss",
-      "Fylke": "Østfold",
-      "visits": 102
-    },
-    {
-      "rank": 162,
-      "ControlDescription": "Yksnøy Post 5",
-      "Kommune": "Sandefjord",
-      "Fylke": "Vestfold",
-      "visits": 102
-    },
-    {
-      "rank": 162,
+      "rank": 174,
       "ControlDescription": "Husøy 1",
       "Kommune": "Færder",
       "Fylke": "Vestfold",
       "visits": 102
     },
     {
-      "rank": 162,
+      "rank": 174,
       "ControlDescription": "Frodåsen",
       "Kommune": "Tønsberg",
       "Fylke": "Vestfold",
       "visits": 102
     },
     {
-      "rank": 162,
-      "ControlDescription": "Eik 1",
+      "rank": 174,
+      "ControlDescription": "Hortenmarka 7",
+      "Kommune": "Horten",
+      "Fylke": "Vestfold",
+      "visits": 102
+    },
+    {
+      "rank": 174,
+      "ControlDescription": "Skjerpeåsen",
       "Kommune": "Tønsberg",
       "Fylke": "Vestfold",
       "visits": 102
     },
     {
-      "rank": 162,
-      "ControlDescription": "Moss kirke",
-      "Kommune": "Moss",
-      "Fylke": "Østfold",
-      "visits": 102
-    },
-    {
-      "rank": 172,
-      "ControlDescription": "Fleischerbrygge 4",
-      "Kommune": "Moss",
-      "Fylke": "Østfold",
-      "visits": 101
-    },
-    {
-      "rank": 172,
+      "rank": 180,
       "ControlDescription": "Mølen",
       "Kommune": "Larvik",
       "Fylke": "Vestfold",
       "visits": 101
     },
     {
-      "rank": 172,
+      "rank": 180,
+      "ControlDescription": "Ringshaug 4",
+      "Kommune": "Tønsberg",
+      "Fylke": "Vestfold",
+      "visits": 101
+    },
+    {
+      "rank": 180,
       "ControlDescription": "Nedre Foss park",
       "Kommune": "Oslo",
       "Fylke": "Oslo",
       "visits": 101
     },
     {
-      "rank": 172,
+      "rank": 180,
       "ControlDescription": "Botanisk hage  3",
       "Kommune": "Oslo",
       "Fylke": "Oslo",
       "visits": 101
     },
     {
-      "rank": 172,
-      "ControlDescription": "Hortenmarka 20",
-      "Kommune": "Horten",
-      "Fylke": "Vestfold",
-      "visits": 101
-    },
-    {
-      "rank": 172,
+      "rank": 180,
       "ControlDescription": "Vestfoldbanen 8",
       "Kommune": "Holmestrand",
       "Fylke": "Vestfold",
       "visits": 101
     },
     {
-      "rank": 172,
-      "ControlDescription": "Skjerpeåsen",
-      "Kommune": "Tønsberg",
-      "Fylke": "Vestfold",
-      "visits": 101
-    },
-    {
-      "rank": 172,
-      "ControlDescription": "Preståsen",
-      "Kommune": "Sandefjord",
-      "Fylke": "Vestfold",
-      "visits": 101
-    },
-    {
       "rank": 180,
+      "ControlDescription": "Kirkeparken",
+      "Kommune": "Fredrikstad",
+      "Fylke": "Østfold",
+      "visits": 101
+    },
+    {
+      "rank": 186,
       "ControlDescription": "UiT 2",
       "Kommune": "Tromsø",
       "Fylke": "Troms",
       "visits": 100
     },
     {
-      "rank": 180,
+      "rank": 186,
       "ControlDescription": "Max Manus",
       "Kommune": "Oslo",
       "Fylke": "Oslo",
       "visits": 100
     },
     {
-      "rank": 180,
-      "ControlDescription": "Ringshaug 4",
-      "Kommune": "Tønsberg",
-      "Fylke": "Vestfold",
-      "visits": 100
-    },
-    {
-      "rank": 180,
-      "ControlDescription": "Kanalen 1",
-      "Kommune": "Moss",
-      "Fylke": "Østfold",
-      "visits": 100
-    },
-    {
-      "rank": 180,
+      "rank": 186,
       "ControlDescription": "Mølen 6",
       "Kommune": "Larvik",
       "Fylke": "Vestfold",
       "visits": 100
     },
     {
-      "rank": 180,
+      "rank": 186,
+      "ControlDescription": "Jutestrand",
+      "Kommune": "Horten",
+      "Fylke": "Vestfold",
+      "visits": 100
+    },
+    {
+      "rank": 186,
       "ControlDescription": "Hjertnesskogen 3",
       "Kommune": "Sandefjord",
       "Fylke": "Vestfold",
       "visits": 100
     },
     {
-      "rank": 180,
-      "ControlDescription": "Hortenmarka 7",
+      "rank": 186,
+      "ControlDescription": "Hortensmarka 2",
       "Kommune": "Horten",
       "Fylke": "Vestfold",
       "visits": 100
     },
     {
-      "rank": 187,
+      "rank": 186,
+      "ControlDescription": "Preståsen 6",
+      "Kommune": "Sandefjord",
+      "Fylke": "Vestfold",
+      "visits": 100
+    },
+    {
+      "rank": 193,
       "ControlDescription": "Bugårdsparken 1",
       "Kommune": "Sandefjord",
       "Fylke": "Vestfold",
       "visits": 99
     },
     {
-      "rank": 187,
+      "rank": 193,
+      "ControlDescription": "Rødsåsen",
+      "Kommune": "Moss",
+      "Fylke": "Østfold",
+      "visits": 99
+    },
+    {
+      "rank": 193,
+      "ControlDescription": "Greveskogen 1",
+      "Kommune": "Tønsberg",
+      "Fylke": "Vestfold",
+      "visits": 99
+    },
+    {
+      "rank": 193,
       "ControlDescription": "Hydro 1",
       "Kommune": "Holmestrand",
       "Fylke": "Vestfold",
       "visits": 99
     },
     {
-      "rank": 187,
-      "ControlDescription": "Fleischerbrygge 5",
-      "Kommune": "Moss",
+      "rank": 193,
+      "ControlDescription": "Lykkebergparken",
+      "Kommune": "Fredrikstad",
       "Fylke": "Østfold",
       "visits": 99
     },
     {
-      "rank": 187,
+      "rank": 193,
       "ControlDescription": "Sauesund",
       "Kommune": "Larvik",
       "Fylke": "Vestfold",
       "visits": 99
     },
     {
-      "rank": 187,
+      "rank": 193,
       "ControlDescription": "Munks tårn",
       "Kommune": "Oslo",
       "Fylke": "Oslo",
       "visits": 99
     },
     {
-      "rank": 187,
-      "ControlDescription": "Kirkeparken",
-      "Kommune": "Fredrikstad",
-      "Fylke": "Østfold",
-      "visits": 99
-    },
-    {
-      "rank": 193,
-      "ControlDescription": "Hydro 3",
-      "Kommune": "Holmestrand",
-      "Fylke": "Vestfold",
-      "visits": 98
-    },
-    {
-      "rank": 193,
-      "ControlDescription": "Mølen 4",
-      "Kommune": "Larvik",
-      "Fylke": "Vestfold",
-      "visits": 98
-    },
-    {
-      "rank": 193,
-      "ControlDescription": "Sølvkrona",
-      "Kommune": "Horten",
-      "Fylke": "Vestfold",
-      "visits": 98
-    },
-    {
-      "rank": 193,
-      "ControlDescription": "Preståsen 6",
-      "Kommune": "Sandefjord",
-      "Fylke": "Vestfold",
-      "visits": 98
-    },
-    {
-      "rank": 197,
+      "rank": 200,
       "ControlDescription": "Ringshaug Ungdomskole",
       "Kommune": "Tønsberg",
       "Fylke": "Vestfold",
-      "visits": 97
-    },
-    {
-      "rank": 197,
-      "ControlDescription": "Rødsåsen",
-      "Kommune": "Moss",
-      "Fylke": "Østfold",
-      "visits": 97
-    },
-    {
-      "rank": 197,
-      "ControlDescription": "Hove",
-      "Kommune": "Arendal",
-      "Fylke": "Aust-Agder",
-      "visits": 97
-    },
-    {
-      "rank": 197,
-      "ControlDescription": "Lykkebergparken",
-      "Kommune": "Fredrikstad",
-      "Fylke": "Østfold",
-      "visits": 97
+      "visits": 98
     }
   ]
 }
