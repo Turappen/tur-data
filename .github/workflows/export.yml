@@ -63,6 +63,7 @@ jobs:
           if [ -d alltime ]; then cp -r alltime public/; fi
           if [ -d poster ]; then cp -r poster public/; fi
           if [ -d besok ]; then cp -r besok public/; fi
+          if [ -d config ]; then cp -r config public/; fi
 
           YEAR=$(TZ=Europe/Oslo date +%Y)
           FIELD="Points$YEAR"
