@@ -73,7 +73,7 @@ jobs:
             -H "X-Parse-Application-Id: ${{ secrets.B4A_APP_ID }}" \
             -H "X-Parse-REST-API-Key: ${{ secrets.B4A_REST_KEY }}" \
             -H "X-Parse-Session-Token: $B4A_SESSION" \
-            --data-urlencode "where={\"$FIELD\":{\"\$gte\":0}}" \
+            --data-urlencode "where={\"$FIELD\":{\"\$gte\":1}}" \
             --data-urlencode "order=-$FIELD" \
             --data-urlencode 'limit=2000' \
             --data-urlencode "keys=username,kommune,$FIELD" \
