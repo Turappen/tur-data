@@ -53,7 +53,7 @@ jobs:
           echo "Logget inn som eksportbruker"
 
 
-      - name: Hent toppliste for året
+      - name: Hent toppliste for året og områdene
         shell: bash
         env:
           B4A_APP_ID: ${{ secrets.B4A_APP_ID }}
@@ -72,9 +72,14 @@ jobs:
           FIELD="Points$YEAR"
           echo "Henter feltet $FIELD"
 
-          node scripts/poengliste.mjs "$FIELD" \
+          node scripts/poengliste.mjs "$FIELD" --fylkesfil fylker-data.json \
             | jq -c --arg y "$YEAR" '{year: $y, generatedAt: (now | todateiso8601), entries: .}' \
             > public/toplist.json
+
+          # Områdelistene lages av de samme brukerne og erstatter nattens kopi fra repoet
+          mkdir -p public/fylker
+          jq -c --arg y "$YEAR" '{year: $y, generatedAt: (now | todateiso8601), fylker: .}' \
+            fylker-data.json > public/fylker/fylker.json
           echo "$(jq '.entries | length' public/toplist.json) brukere"
 
       - name: Hent toppliste for måneden

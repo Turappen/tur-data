@@ -16,25 +16,6 @@ concurrency:
 
 env:
   FYLKE_FIELD: Fylke            # kolonnen i brukerklassen som inneholder fylket
-  FYLKER: |
-    Akershus
-    Aust-Agder
-    Buskerud
-    Finnmark
-    Hedmark
-    Hordaland
-    Møre og Romsdal
-    Nordland
-    Oppland
-    Oslo
-    Rogaland
-    Sogn og Fjordane
-    Telemark
-    Troms
-    Trøndelag
-    Vest-Agder
-    Vestfold
-    Østfold
 
 jobs:
   fylker:
@@ -82,7 +63,7 @@ jobs:
           FIELD="Points$YEAR"
           echo "Henter feltet $FIELD"
 
-          mapfile -t LIST <<< "$FYLKER"
+          mapfile -t LIST < scripts/fylker.txt
           mkdir -p parts fylker
           N=0
 

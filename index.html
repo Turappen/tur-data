@@ -330,15 +330,13 @@ function render() {
   summaryEl.hidden = true;
   footerEl.textContent = view === 'archive'
     ? 'Sluttresultat for valgt måned.'
-    : view === 'fylker'
-      ? 'Områdelistene oppdateres hver natt.'
-      : view === 'alltime'
-        ? alltimeFooter()
-        : view === 'poster'
-          ? posterFooter()
-          : view === 'daily'
-            ? 'Oppdateres hver natt. Alle besøk telles, også fra brukere som har reservert seg.'
-            : 'Oppdateres jevnlig mellom kl. 09 og 24.';
+    : view === 'alltime'
+      ? alltimeFooter()
+      : view === 'poster'
+        ? posterFooter()
+        : view === 'daily'
+          ? 'Oppdateres hver natt. Alle besøk telles, også fra brukere som har reservert seg.'
+          : 'Oppdateres jevnlig mellom kl. 09 og 24.';
 
   const file = fileFor(view);
   if (!file) { updatedEl.textContent = ''; message(view === 'daily' ? 'Ingen måneder er talt opp ennå.' : 'Ingen tidligere måneder er lagret ennå.'); return; }
