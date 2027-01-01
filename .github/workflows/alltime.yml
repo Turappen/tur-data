@@ -59,13 +59,14 @@ jobs:
           KEYS="objectId,username,kommune,$(seq "$START_YEAR" "$END_YEAR" | sed 's/^/Points/' | paste -sd,)"
           echo "Teller år $START_YEAR–$END_YEAR"
 
-          # Henter alle brukere med poeng i minst ett av årene, 1000 om gangen
+          # Henter alle brukere med poeng i minst ett av årene, 1000 om gangen.
+          # Brukere med listSuspend = true utelates
           mkdir -p pages
           LAST=""; PAGE=0
           while : ; do
             PAGE=$((PAGE+1))
             WHERE=$(jq -cn --argjson y "$YEARS" --arg last "$LAST" '
-              { "$or": [ $y[] | { ("Points\(.)"): { "$gt": 0 } } ] }
+              { "$or": [ $y[] | { ("Points\(.)"): { "$gt": 0 } } ], listSuspend: { "$ne": true } }
               + (if $last == "" then {} else { objectId: { "$gt": $last } } end)')
 
             curl -sf -G "https://parseapi.back4app.com/users" \
