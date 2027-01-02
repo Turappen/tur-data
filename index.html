@@ -189,6 +189,7 @@ const chartEl = document.getElementById('chart');
 const searchBox = document.getElementById('search-box');
 const tabs = [...document.querySelectorAll('.tab')];
 const fmt = new Intl.NumberFormat('nb-NO');
+const TOP_LIMIT = 250;   // så mange vises på års- og månedslisten
 
 // Én post per liste, nøkkelen er filnavnet
 const cache = {};   // fil -> { data, error, loading }
@@ -363,22 +364,30 @@ function render() {
     summaryEl.hidden = false;
   }
 
+  const limited = (view === 'year' || view === 'month') && data.entries.length > TOP_LIMIT;
   if ((view === 'year' || view === 'month') && data.entries.length) {
     const period = view === 'month'
       ? monthLabel(data.month)
       : data.year || new Date(data.generatedAt).getFullYear();
     summaryEl.textContent = `Antall deltakere i ${period}: ${fmt.format(data.entries.length)}`;
+    if (limited) {
+      const note = document.createElement('span');
+      note.className = 'summary-note';
+      note.textContent = `Listen viser de ${TOP_LIMIT} beste`;
+      summaryEl.append(note);
+    }
     summaryEl.hidden = false;
   }
 
-  const all = view === 'fylker' ? (data.byName[fylke] || []) : data.entries;
+  const all = view === 'fylker' ? (data.byName[fylke] || [])
+    : limited ? data.entries.slice(0, TOP_LIMIT) : data.entries;
   const q = searchEl.value.trim().toLowerCase();
   const rows = q ? all.filter(e => (e.search || e.label).toLowerCase().includes(q)) : all;
 
   if (!rows.length) {
     if (q) message(view === 'visits' || view === 'poster'
       ? `Ingen ${view === 'poster' ? 'poster' : 'besøk'} passer med «${searchEl.value.trim()}».`
-      : `Ingen navn eller kommuner inneholder «${searchEl.value.trim()}».`);
+      : `Ingen navn eller kommuner${limited ? ` blant de ${TOP_LIMIT} beste` : ''} inneholder «${searchEl.value.trim()}».`);
     else if (view === 'year') message('Listen er tom.');
     else if (view === 'visits') message('Ingen besøk er registrert i dag ennå.');
     else if (view === 'fylker') message(`Ingen i ${fylke || 'dette området'} har poeng ennå.`);
