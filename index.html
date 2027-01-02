@@ -363,6 +363,14 @@ function render() {
     summaryEl.hidden = false;
   }
 
+  if ((view === 'year' || view === 'month') && data.entries.length) {
+    const period = view === 'month'
+      ? monthLabel(data.month)
+      : data.year || new Date(data.generatedAt).getFullYear();
+    summaryEl.textContent = `Antall deltakere i ${period}: ${fmt.format(data.entries.length)}`;
+    summaryEl.hidden = false;
+  }
+
   const all = view === 'fylker' ? (data.byName[fylke] || []) : data.entries;
   const q = searchEl.value.trim().toLowerCase();
   const rows = q ? all.filter(e => (e.search || e.label).toLowerCase().includes(q)) : all;
